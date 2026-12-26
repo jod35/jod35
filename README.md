@@ -1,6 +1,6 @@
 
 <p align="center">
-  Hi, My name is Jonathan Ssali Kiggundu (JSK). Most code here is code from my YouTube channel.
+  Hi, My name is Jonathan Ssali Kiggundu (JSK).
 </p>
 
 <p align="center">
